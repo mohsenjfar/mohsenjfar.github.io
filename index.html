@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohsen J. Far — AI Automation Developer</title>
+  <meta name="description" content="AI Automation Developer — Python & custom AI agents, n8n, and full-stack web. LLM tool-calling agents, systematic automation, and production web apps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="brand">MJF</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <p class="eyebrow">AI Automation Developer</p>
+      <h1>Mohsen J. Far</h1>
+      <p class="tagline">Python &amp; Custom AI Agents · n8n · Full-Stack Web</p>
+      <p class="intro">
+        I build automation systems and web applications that solve real operational
+        problems — LLM tool-calling agents with scoped, auditable actions, not
+        open-ended prompting.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        I build automation systems and web applications that solve real operational
+        problems — from AI-powered task and resource management bots to algorithmic
+        trading systems and full-stack business platforms.
+      </p>
+      <ul class="about-list">
+        <li><strong>AI automation</strong> — LLM tool-calling agents with tightly scoped, auditable actions (not open-ended prompting).</li>
+        <li><strong>Systematic automation</strong> — encoding repeatable decision processes into reliable, risk-managed systems.</li>
+        <li><strong>Full-stack web</strong> — FastAPI/React and Python/Jinja apps, from database design to production deployment.</li>
+      </ul>
+      <p class="muted">
+        I work full-time in engineering-services operations and take on freelance
+        projects in parallel — scoped engagements with clear deliverables. Open to work
+        in AI automation, backend/full-stack development, and workflow automation
+        (n8n + custom code where n8n hits its limits).
+      </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>arabot</h3>
+          <p>AI-assisted Telegram bot for task &amp; resource management — LLM tool-calling restricted to 6 auditable functions.</p>
+          <ul class="tags">
+            <li>Python</li><li>LLM tool-calling</li><li>Telegram</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/mohsenjfar/arabot" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>trade</h3>
+          <p>Algorithmic crypto trading bot — structure-based entries, risk-fractional position sizing, 1000+ commits of iteration.</p>
+          <ul class="tags">
+            <li>Python</li><li>freqtrade</li><li>Systematic</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/mohsenjfar/trade" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>dorsadesign</h3>
+          <p>Bilingual (EN/FA) architecture portfolio site with a custom admin CMS — live in production.</p>
+          <ul class="tags">
+            <li>FastAPI</li><li>React</li><li>PostgreSQL</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/mohsenjfar/dorsadesign" target="_blank" rel="noopener">Code ↗</a>
+            <a href="https://dorsadesign.ir" target="_blank" rel="noopener">Live ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>sadrafars</h3>
+          <p>Construction-engineering tariff calculator + interactive map for searching Sadra city plots and districts.</p>
+          <ul class="tags">
+            <li>Python</li><li>Maps</li><li>PocketBase</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/mohsenjfar/sadrafars" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <h2>Get in touch</h2>
+      <p>Available for freelance projects in AI automation, backend/full-stack, and workflow automation.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:mohsen.j.far@gmail.com">Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/mohsenjfar" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/mohsenjfar" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Mohsen J. Far</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
